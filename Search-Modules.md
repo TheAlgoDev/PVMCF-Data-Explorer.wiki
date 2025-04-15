@@ -23,10 +23,7 @@
 </ul>
 <hr>
 <h3>Screenshot Gallery</h3>
-<p>Add screenshots by placing them in the <code inline="">/images/</code> folder in your repo and referencing them like this:</p>
-<pre><code class="language-markdown">![Search Interface](../images/module_search_ui.png)
-</code></pre>
-<p>Here’s a sample layout you might use:</p>
+
 <h4>🔍 Search Panel</h4>
 <p><img src="https://github.com/user-attachments/assets/8687777c-3cce-4c91-90a0-9eaaadeb4fbd" alt="Search Bar"></p>
 <h4>📈 Example Output Files (Downloaded Zip)</h4>
