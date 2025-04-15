@@ -22,7 +22,7 @@
 </li>
 </ul>
 <hr>
-<h3>🤪 Screenshot Gallery</h3>
+<h3>Screenshot Gallery</h3>
 <p>Add screenshots by placing them in the <code inline="">/images/</code> folder in your repo and referencing them like this:</p>
 <pre><code class="language-markdown">![Search Interface](../images/module_search_ui.png)
 </code></pre>
