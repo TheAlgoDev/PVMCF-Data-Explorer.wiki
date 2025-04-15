@@ -28,7 +28,7 @@
 </code></pre>
 <p>Here’s a sample layout you might use:</p>
 <h4>🔍 Search Panel</h4>
-<p><img src="https://chatgpt.com/images/search_bar.png" alt="Search Bar"></p>
+<p><img src="https://github.com/user-attachments/assets/8687777c-3cce-4c91-90a0-9eaaadeb4fbd" alt="Search Bar"></p>
 <h4>📈 Example Output Table (IV Tab)</h4>
 <p><img src="https://chatgpt.com/images/iv_table_preview.png" alt="IV Table"></p>
 <h4>📁 CSV Export Summary</h4>
