@@ -41,8 +41,8 @@ dark-iv-metadata | Dark IV curve metadata
 el-metadata | Electroluminescence imaging
 ir-indoor-metadata | Indoor infrared imaging
 uvf-indoor-metadata | UV fluorescence metadata
-scanner-nc-metadata | 3D scanner data
-module-status | Tracking deployment/retirement
+scanner-nc-metadata | Non-contact EL scanner data
+module-status | Tracking status and events
 module-metadata | Metadata used in README summary
 
 
