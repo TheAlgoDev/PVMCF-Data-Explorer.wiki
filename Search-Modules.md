@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h2>📁 Module Search Tool</h2>
-<p>This page documents the <strong>Module Search Across Characterizations</strong> module, a key part of the <strong>PVMCF Data Explorer</strong> Shiny for Python application.</p>
+<p>This page documents the <strong>Module Search Across Characterizations</strong> module, a key part of the <strong>PVMCF Data Explorer</strong> Python application.</p>
 <hr>
 <h3>🔎 Overview</h3>
 <p>The Module Search tool allows users to search across PV characterization datasets by either <code inline="">module-id</code> or <code inline="">serial-number</code>. It streamlines the process of retrieving multiple measurement types and downloading clean, organized CSV files in a single ZIP export.</p>
