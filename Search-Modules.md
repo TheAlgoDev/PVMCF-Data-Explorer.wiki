@@ -29,10 +29,10 @@
 <p>Here’s a sample layout you might use:</p>
 <h4>🔍 Search Panel</h4>
 <p><img src="https://github.com/user-attachments/assets/8687777c-3cce-4c91-90a0-9eaaadeb4fbd" alt="Search Bar"></p>
-<h4>📈 Example Output Table (IV Tab)</h4>
-<p><img src="https://chatgpt.com/images/iv_table_preview.png" alt="IV Table"></p>
-<h4>📁 CSV Export Summary</h4>
-<p><img src="https://chatgpt.com/images/zip_export_summary.png" alt="ZIP Output"></p>
+<h4>📈 Example Output Files (Downloaded Zip)</h4>
+<p><img src="https://github.com/user-attachments/assets/dfd515b2-1dbd-47c8-bc20-26f9b01484c0" alt="IV Table"></p>
+<h4>📁 README Export Summary</h4>
+<p><img src="https://github.com/user-attachments/assets/b47fb496-9186-4b72-b0ef-67b0807ef778" alt="ZIP Output"></p>
 <hr>
 <h3>🗃️ Tables Queried</h3>
 <p>This module pulls data from the following tables:</p>
@@ -81,4 +81,3 @@ module-metadata | Metadata used in README summary
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
-![image](https://github.com/user-attachments/assets/8687777c-3cce-4c91-90a0-9eaaadeb4fbd)
